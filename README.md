@@ -44,4 +44,4 @@ After changing files, raise `CACHE` in `sw.js` (for example `v6` → `v7`) so in
 
 ---
 
-Concept & design: **Ovi Demetrian** · built with Claude
+Design by **Ovi Demetrian** · built with Claude
